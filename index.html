@@ -343,10 +343,10 @@ html{scroll-behavior:auto}
     <div class="rv">
       <div class="k">Pricing</div>
       <h2>Try it for a day or go Pro.</h2>
-      <p class="sub">Same BuzzPilot on both. Pro takes the limits off completely and renews weekly, so you're never locked in.</p>
+      <p class="sub">Same BuzzPilot on both. Pro takes the activity cap off and renews weekly, so you're never locked in.</p>
     </div>
     <div class="plans" id="plans"></div>
-    <p class="note rv">Day pass limits are listed at checkout. Prices in USD.</p>
+    <p class="note rv">A day pass covers 25 activities, up to 300 question reviews, in 24 hours. Both plans work on one device at a time. Prices in USD.</p>
   </section>
 
   <section class="s w" id="faq">
@@ -429,15 +429,15 @@ demoObs.observe($('#demoBox'));
 
 /* pricing */
 const plans=[
- {n:'Day Pass',p:'$5',per:'one day',d:'Perfect for a big assignment or the night before a test.',f:['Full BuzzPilot for 24 hours','Question breakdowns','Video recaps','Daily usage limits'],b:'Get a day pass',c:'g'},
- {n:'Pro',p:'$12',per:'per week',d:'For keeping up all week with no limits at all.',f:['Everything in Day Pass','Unlimited usage','Billed weekly, cancel anytime','First in line for new stuff'],b:'Go Pro',c:'p',pro:1}
+ {n:'Day Pass',p:'$5',per:'one day',d:'Perfect for a big assignment or the night before a test.',f:['Full BuzzPilot for 24 hours','Question breakdowns','Video recaps','25 activities in 24 hours'],b:'Get a day pass',c:'g'},
+ {n:'Pro',p:'$12',per:'per week',d:'For keeping up all week without counting activities.',f:['Everything in Day Pass','Unlimited usage','Billed weekly, cancel anytime','First in line for new stuff'],b:'Go Pro',c:'p',pro:1}
 ];
 $('#plans').innerHTML=plans.map(p=>`<div class="plan spot rv${p.pro?' pro':''}">${p.pro?'<span class="tag">Best value</span>':''}<h3>${p.n}</h3><div class="pr"><b>${p.p}</b><span>${p.per}</span></div><p>${p.d}</p><a class="btn ${p.c}" href="#">${p.b}</a><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
 
 /* faq */
 const faqs=[
  ['Does it work on a school Chromebook?','If your school lets you install Chrome extensions, yes. Some schools lock that down, and if yours does it won\'t install.'],
- ['What happens when my day pass ends?','It just stops after 24 hours. Nothing renews and you won\'t get charged again unless you buy another one.'],
+ ['What happens when my day pass ends?','It covers 25 activities in 24 hours, and the BuzzPilot card shows how many you have left and when it expires. After 24 hours it just stops. Nothing renews and you won\'t get charged again unless you buy another one.'],
  ['How does Pro billing work?','Pro is $12 and renews every week. Cancel whenever and you keep access until the end of the week you paid for.'],
  ['Is BuzzPilot made by Agilix?','No. BuzzPilot is an independent extension that works on top of Agilix Buzz pages.']
 ];
