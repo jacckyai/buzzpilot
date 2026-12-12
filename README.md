@@ -13,7 +13,8 @@ Live at https://jacckyai.github.io/buzzpilot/ . GitHub Pages redeploys from `mai
 
 - Keep the look: dark ink `#09090b`, text `#f4f4f5`, muted `#9a9aa2`, amber accent `#FFB224`, fonts Geist and Geist Mono.
 - Copy sounds casual and plain. No em dashes.
-- BuzzPilot is a study buddy. It only reads the page and explains things in its panel. Never write copy that says it completes, answers or submits work.
-- Don't change the promises in `privacy.html` or `terms.html` unless Jack asks. They have to match what the extension actually does.
+- BuzzPilot is a visual study copilot for supported Buzz question activities. It can enter AI-generated suggestions into supported answer fields and currently pauses before final quiz submission. Do not describe it as read-only or imply universal activity support.
+- Describe user review, academic-integrity responsibilities, data handling and unsupported activity types accurately. Copywriting does not guarantee Chrome Web Store or payment-provider approval.
+- Keep `privacy.html` and `terms.html` aligned to actual extension behavior and deployed data/payment services; checkout is not currently enabled.
 - Keep `og:image` as the full URL so link previews work.
-- After editing, open the page locally and check it on desktop and at phone width, then commit and push to `main`.
+- After editing, check the page on desktop and at phone width. Do not commit or push unless explicitly requested.
