@@ -264,7 +264,7 @@ html{scroll-behavior:auto}
     </nav>
     <div class="hr">
       <a class="btn sm t" href="#how">How it works</a>
-      <a class="btn sm p" href="#pricing">Proposed $5 pass</a>
+      <a class="btn sm p" href="#pricing">Get BuzzPilot</a>
     </div>
   </div>
 </header>
@@ -276,10 +276,10 @@ html{scroll-behavior:auto}
       <h1 class="in2"><span>Your Visual</span><span>Study Copilot</span><span>for Buzz.</span></h1>
       <p class="lede in3">Unpack tricky concepts and keep supported Buzz question activities moving without constant tab-switching. BuzzPilot offers guided walkthroughs and AI suggestions; you review every suggestion and choose what happens next.</p>
       <div class="cta in4">
-        <a class="btn p" href="#pricing">View the proposed $5 pass</a>
+        <a class="btn p" href="#pricing">See plans</a>
         <a class="btn g" href="#demo">See it work</a>
       </div>
-      <p class="fine in5">Proposed one-time <b>$5</b> study pass · 24 hours · Checkout not enabled</p>
+      <p class="fine in5"><b>$5</b> Crunch Pass for 24 hours · or <b>$12</b> a week unlimited</p>
     </div>
 
     <div class="stage in6" aria-hidden="true">
@@ -339,11 +339,11 @@ html{scroll-behavior:auto}
   <section class="s w" id="pricing">
     <div class="rv">
       <div class="k">Pricing</div>
-      <h2>A focused 24-hour study sprint.</h2>
-      <p class="sub">The proposed one-time Crunch Pass is designed for a focused study session. Checkout is not currently enabled.</p>
+      <h2>Pick how you study.</h2>
+      <p class="sub">Grab a one-time Crunch Pass for a focused session, or go Weekly Unlimited if you study every day.</p>
     </div>
     <div class="plans" id="plans"></div>
-    <p class="note rv">Proposed allowance: up to 25 guided activities or 300 question walkthroughs in 24 hours, one active device at a time. Fair-use limits apply. Checkout is not currently enabled; no purchase is available from this page.</p>
+    <p class="note rv">Buy with the same email you use to sign in to BuzzPilot. Crunch Pass covers up to 25 guided activities or 300 question walkthroughs in 24 hours. Both plans: one active device at a time, fair-use limits apply. Secure checkout by Stripe. See the <a href="refunds.html">refund policy</a>.</p>
   </section>
 
   <section class="s w" id="faq">
@@ -358,7 +358,7 @@ html{scroll-behavior:auto}
     <svg class="big" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 3.4 L18.6 11.2 L12.2 12.9 L9.6 19.6 Z" fill="#f4f4f5"/><path d="M4.2 3.4 L12.2 12.9 L9.6 19.6 Z" fill="#f4f4f5" opacity=".6"/><path d="M18.8,15.2L19.37,18.03L22.2,18.6L19.37,19.17L18.8,22L18.23,19.17L15.4,18.6L18.23,18.03Z" fill="#FFB224"/></svg>
     <h2>Keep your next study session moving.</h2>
     <p class="sub" style="margin-top:0">Use BuzzPilot as a companion for guided review, not a substitute for your own understanding.</p>
-    <a class="btn p" href="#pricing">View the proposed pass</a>
+    <a class="btn p" href="#pricing">See plans</a>
   </section>
 </main>
 
@@ -370,7 +370,7 @@ html{scroll-behavior:auto}
         <p>A visual study copilot for supported Buzz question activities: guided walkthroughs and AI suggestions, with you in control.</p>
       </div>
       <div><h5>Product</h5><a href="#how">How it works</a><a href="#demo">See it work</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
-      <div><h5>Study pass</h5><a href="#pricing">Proposed pass details</a></div>
+      <div><h5>Plans</h5><a href="#pricing">Crunch Pass</a><a href="#pricing">Weekly Unlimited</a></div>
       <div><h5>Legal</h5><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a><a href="refunds.html">Refunds</a><a href="mailto:buzzpilot.help@gmail.com">Contact</a></div>
     </div>
     <div class="legal"><span>© 2026 BuzzPilot</span><span>Academic integrity: BuzzPilot is a personal study and productivity assistant designed to help students organize readings, understand coursework and review concepts efficiently. Users are responsible for following their school's academic integrity policies.</span><span>Independent product; not affiliated with Agilix Labs, Inc.</span></div>
@@ -429,15 +429,17 @@ demoObs.observe($('#demoBox'));
 
 /* pricing */
 const plans=[
- {n:'24-Hour Crunch Pass',p:'$5',per:'one time · proposed',d:'For focused study sessions and deadline crunches. No recurring subscription. Checkout is not currently enabled.',f:['Proposed: up to 25 guided activities or 300 question walkthroughs','Proposed: 24 hours from activation','Guided walkthroughs on supported question activities','One active device at a time'],b:'Checkout not available',c:'g'}
+ {n:'24-Hour Crunch Pass',p:'$5',per:'one time',d:'For focused study sessions and deadline crunches. No subscription, nothing renews.',f:['Up to 25 guided activities or 300 question walkthroughs','24 hours from activation','Guided walkthroughs on supported question activities','One active device at a time'],b:'Get the Crunch Pass',c:'g',u:'https://buy.stripe.com/test_dRm5kv35zeM14grcdw5sA00'},
+ {n:'Weekly Unlimited',p:'$12',per:'per week',d:'For students who study every day. Renews weekly, cancel anytime from your Account tab.',f:['Unlimited reviews, fair use applies','Everything in the Crunch Pass','Cancel anytime, keep access until your week ends','One active device at a time'],b:'Go Weekly Unlimited',c:'p',u:'https://buy.stripe.com/test_00w4grfSl7jz14ffpI5sA01',pro:1}
 ];
-$('#plans').innerHTML=plans.map(p=>`<div class="plan spot rv${p.pro?' pro':''}">${p.pro?'<span class="tag">Best value</span>':''}<h3>${p.n}</h3><div class="pr"><b>${p.p}</b><span>${p.per}</span></div><p>${p.d}</p><a class="btn ${p.c}" href="#">${p.b}</a><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+$('#plans').innerHTML=plans.map(p=>`<div class="plan spot rv${p.pro?' pro':''}">${p.pro?'<span class="tag">Best value</span>':''}<h3>${p.n}</h3><div class="pr"><b>${p.p}</b><span>${p.per}</span></div><p>${p.d}</p><a class="btn ${p.c}" href="${p.u}" target="_blank" rel="noopener">${p.b}</a><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
 
 /* faq */
 const faqs=[
  ['Does it work on a school Chromebook?','If your school lets you install Chrome extensions, yes. Some schools lock that down, and if yours does it won\'t install.'],
   ['What can BuzzPilot do on an activity?','On supported Buzz question activities, BuzzPilot can prepare AI suggestions and enter them into answer fields. It pauses before final quiz submission so you can review and decide. Activity types and page layouts vary; review and edit suggestions yourself.'],
-  ['What is the 24-Hour Crunch Pass?','The proposed one-time price is $5 for 24 hours from activation, covering up to 25 guided activities or 300 question walkthroughs. Checkout is not currently enabled, so no purchase is available here.'],
+  ['What is the 24-Hour Crunch Pass?','A one-time $5 pass for 24 hours from activation, covering up to 25 guided activities or 300 question walkthroughs. Nothing renews.'],
+  ['What is Weekly Unlimited?','$12 a week for unlimited reviews, with fair-use limits. It renews every week, and you can cancel anytime from the Account tab in BuzzPilot. You keep access until the week you paid for ends.'],
  ['Does BuzzPilot submit my work?','For supported quiz pages, the current study workflow pauses before the final quiz submission so you can review and decide what to do. Some page controls or answer events can have page-specific effects; inspect the activity and follow your school\'s rules.'],
  ['Is BuzzPilot made by Agilix?','No. BuzzPilot is an independent extension that works on top of Agilix Buzz pages.']
 ];
