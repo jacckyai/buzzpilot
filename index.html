@@ -279,7 +279,7 @@ html{scroll-behavior:auto}
         <a class="btn p" href="#pricing">See plans</a>
         <a class="btn g" href="#demo">See it work</a>
       </div>
-      <p class="fine in5"><b>$5</b> Crunch Pass for 24 hours · or <b>$12</b> a week unlimited</p>
+      <p class="fine in5"><b>$5</b> Crunch Pass for 24 hours · or <b>$12</b> a week with fair-use limits</p>
     </div>
 
     <div class="stage in6" aria-hidden="true">
@@ -343,7 +343,7 @@ html{scroll-behavior:auto}
       <p class="sub">Grab a one-time Crunch Pass for a focused session, or go Weekly Unlimited if you study every day.</p>
     </div>
     <div class="plans" id="plans"></div>
-    <p class="note rv">Buy with the same email you use to sign in to BuzzPilot. Crunch Pass covers up to 25 guided activities or 300 question walkthroughs in 24 hours. Both plans: one active device at a time, fair-use limits apply. Secure checkout by Stripe. See the <a href="refunds.html">refund policy</a>.</p>
+    <p class="note rv">Stripe checkout is in test mode. No real charges. Use your sign-in email. Both plans allow one active device and one review at a time. See the <a href="terms.html#plans">usage limits</a> and <a href="refunds.html">refund policy</a>.</p>
   </section>
 
   <section class="s w" id="faq">
@@ -429,17 +429,17 @@ demoObs.observe($('#demoBox'));
 
 /* pricing */
 const plans=[
- {n:'24-Hour Crunch Pass',p:'$5',per:'one time',d:'For focused study sessions and deadline crunches. No subscription, nothing renews.',f:['Up to 25 guided activities or 300 question walkthroughs','24 hours from activation','Guided walkthroughs on supported question activities','One active device at a time'],b:'Get the Crunch Pass',c:'g',u:'https://buy.stripe.com/test_dRm5kv35zeM14grcdw5sA00'},
- {n:'Weekly Unlimited',p:'$12',per:'per week',d:'For students who study every day. Renews weekly, cancel anytime from your Account tab.',f:['Unlimited reviews, fair use applies','Everything in the Crunch Pass','Cancel anytime, keep access until your week ends','One active device at a time'],b:'Go Weekly Unlimited',c:'p',u:'https://buy.stripe.com/test_00w4grfSl7jz14ffpI5sA01',pro:1}
+ {n:'24-Hour Crunch Pass',p:'$5',per:'one time',d:'For focused study sessions and deadline crunches. No subscription, nothing renews.',f:['Up to 25 activity starts, 300 questions and 120 AI operations','24 hours from activation','Guided walkthroughs on supported question activities','One active device at a time'],b:'Get the Crunch Pass',c:'g',u:'https://buy.stripe.com/test_dRm5kv35zeM14grcdw5sA00'},
+ {n:'Weekly Unlimited',p:'$12',per:'per week',d:'For students who study every day. Renews weekly, cancel anytime from your Account tab.',f:['12 distinct assignments per rolling hour','Up to 300 review starts per week','Cancel anytime, keep access until your week ends','One active device at a time'],b:'Go Weekly Unlimited',c:'p',u:'https://buy.stripe.com/test_00w4grfSl7jz14ffpI5sA01',pro:1}
 ];
 $('#plans').innerHTML=plans.map(p=>`<div class="plan spot rv${p.pro?' pro':''}">${p.pro?'<span class="tag">Best value</span>':''}<h3>${p.n}</h3><div class="pr"><b>${p.p}</b><span>${p.per}</span></div><p>${p.d}</p><a class="btn ${p.c}" href="${p.u}" target="_blank" rel="noopener">${p.b}</a><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
 
 /* faq */
 const faqs=[
  ['Does it work on a school Chromebook?','If your school lets you install Chrome extensions, yes. Some schools lock that down, and if yours does it won\'t install.'],
-  ['What can BuzzPilot do on an activity?','On supported Buzz question activities, BuzzPilot can prepare AI suggestions and enter them into answer fields. It pauses before final quiz submission so you can review and decide. Activity types and page layouts vary; review and edit suggestions yourself.'],
-  ['What is the 24-Hour Crunch Pass?','A one-time $5 pass for 24 hours from activation, covering up to 25 guided activities or 300 question walkthroughs. Nothing renews.'],
-  ['What is Weekly Unlimited?','$12 a week for unlimited reviews, with fair-use limits. It renews every week, and you can cancel anytime from the Account tab in BuzzPilot. You keep access until the week you paid for ends.'],
+  ['What can BuzzPilot do on an activity?','BuzzPilot can fill supported quiz fields with AI suggestions. Check and edit them before submitting yourself. It can also start playback and advance lesson sections. Buzz may record completion or change grades as you go.'],
+  ['What is the 24-Hour Crunch Pass?','$5 once for 24 hours from activation. Up to 25 activity starts, 300 questions and 120 AI operations. Restarting the same assignment can use another activity. A review can use more than one AI operation. Each limit applies separately. No renewal.'],
+  ['What is Weekly Unlimited?','$12 per week, renewing until canceled. Up to 12 distinct assignments per rolling hour. Reopening one already counted uses no extra hourly slot. Each start counts toward 300 per week. Weekly limits also include 10,000 AI operations and a $25 estimated AI cost ceiling at no extra charge. Usage resets Thursday at 00:00 UTC. Cancel in Account and keep access through your paid week.'],
  ['Does BuzzPilot submit my work?','For supported quiz pages, the current study workflow pauses before the final quiz submission so you can review and decide what to do. Some page controls or answer events can have page-specific effects; inspect the activity and follow your school\'s rules.'],
  ['Is BuzzPilot made by Agilix?','No. BuzzPilot is an independent extension that works on top of Agilix Buzz pages.']
 ];

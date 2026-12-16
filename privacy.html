@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Privacy policy · BuzzPilot</title>
-<meta name="description" content="BuzzPilot privacy policy.">
+<meta name="description" content="BuzzPilot privacy policy: what is collected, who processes it, and how to contact us.">
 <meta name="theme-color" content="#09090b">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,14 +36,16 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--dim);font-siz
 </style></head><body>
 <header><div class="w hd"><a class="logo" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 3.4 L18.6 11.2 L12.2 12.9 L9.6 19.6 Z" fill="#f4f4f5"/><path d="M4.2 3.4 L12.2 12.9 L9.6 19.6 Z" fill="#f4f4f5" opacity=".6"/><path d="M18.8,15.2L19.37,18.03L22.2,18.6L19.37,19.17L18.8,22L18.23,19.17L15.4,18.6L18.23,18.03Z" fill="#FFB224"/></svg>BuzzPilot</a><nav class="tabs"><a href="privacy.html" class=on>Privacy</a><a href="terms.html">Terms</a><a href="refunds.html">Refunds</a></nav></div></header>
 <main class="w">
-<div class="top"><div class="k">Legal</div><h1>Privacy policy</h1><p>What BuzzPilot reads, what it doesn't, and what happens to your data. Written in plain English on purpose.</p><small>Last updated December 12, 2026</small></div>
+<div class="top"><div class="k">Legal</div><h1>Privacy policy</h1><p>What BuzzPilot reads, what it doesn't, and what happens to your data. Written in plain English on purpose.</p><small>Last updated December 16, 2026</small></div>
 <div class="grid"><aside><a href="#short">The short version</a><a href="#who">Who we are</a><a href="#collect">What we collect</a><a href="#not">What we don't collect</a><a href="#use">How we use it</a><a href="#share">Who we share it with</a><a href="#keep">How long we keep it</a><a href="#security">Security</a><a href="#kids">Age</a><a href="#choices">Your choices</a><a href="#changes">Changes</a><a href="#contact">Contact</a></aside><article>
 
 <h2 id="short">The short version</h2>
 <ul>
-<li>BuzzPilot reads the supported Buzz activity you choose to review, to prepare explanations and suggestions.</li>
-<li>On supported activities, it can enter AI-generated suggestions into answer fields. It pauses before final quiz submission so you can review and decide.</li>
+<li>BuzzPilot checks supported Buzz pages for the current activity and shows the review card. You choose when to start a review.</li>
+<li>During a review, question text, choices, relevant answer state and context can reach our service and AI providers. If you enable image questions, they may also receive unredacted images.</li>
+<li>BuzzPilot can fill answer fields, start media and advance lessons. You submit quizzes yourself. Buzz may save changes, record completion or update grades as you go.</li>
 <li>It does not ask for or store your Buzz password. It uses the signed-in Buzz session available in your browser to access the activity.</li>
+<li>You sign in to BuzzPilot with your email and a one-time code. Payments are handled by Stripe, and we never see your card number.</li>
 <li>We don't sell your data and we don't run ads.</li>
 </ul>
 
@@ -52,55 +54,78 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--dim);font-siz
 <div class="box a"><p><b>Not affiliated with Agilix.</b> BuzzPilot is an independent product. It is not made, endorsed, sponsored or approved by Agilix Labs, Inc. Agilix and Buzz are trademarks of their owners. We only use those names to say what BuzzPilot works with.</p></div>
 
 <h2 id="collect">What we collect</h2>
-<h3>Page content, when you ask for it</h3>
-<p>When you start a review, BuzzPilot reads content from the supported Buzz activity in your current tab. Depending on the activity, that can include page text, question prompts, answer choices, answer-field state, controls and activity status. The extension may send the prompt and choice text needed for a response to the configured BuzzPilot decision service and its AI provider. The extension can enter generated suggestions into supported answer fields. It does not ask you to provide your Buzz password; it uses the active Buzz session in your browser for Buzz activity requests.</p>
-<p>The page might show your name or class name. BuzzPilot doesn't look for that, but it may be in the text it reads.</p>
-<h3>Account and payment info</h3>
-<p>Paid checkout is not currently enabled on this site. No payment or plan activation occurs through the site. If paid access is introduced, account and payment providers, data collection and retention will be disclosed before checkout is enabled.</p>
+<h3>Activity content and images</h3>
+<p>On supported Buzz pages, the extension uses your existing Buzz session to check activity and submission status. It can read the page and accessible lesson frames, including instructions and controls. When you start a review, our service may receive the following for AI processing.</p>
+<ul>
+<li>Question text, answer choices and relevant answer state, which may include text you entered.</li>
+<li>Short excerpts of instructions or earlier activity context where available.</li>
+<li>Question and answer images if you enable image questions. That choice persists on this device. Image pixels are not redacted and may contain names, faces or other sensitive details. Only enable this if you have permission to share them.</li>
+</ul>
+<p>Text filtering cannot catch every personal detail. Check the activity before starting. The extension uses your Buzz session with Buzz and does not send your Buzz password or Buzz session token to our AI service.</p>
+<p>BuzzPilot's server forwards that content to an AI provider (see "Who we share it with") and returns the result. The server does not write question text, answer choices or images to its database or disk. Our server logs record counts and error types, not content.</p>
+<h3>Account and sign-in data</h3>
+<p>To sign in, you give us your email address. We email you a six-digit code. We store your email address, a hash of the code (which expires after 10 minutes), a one-way hash of the IP address that asked for the code, and your sign-in sessions (a one-way hash of each session token, plus creation, last-use and expiry times). Sessions last up to 30 days and rotate each time they are refreshed.</p>
+<h3>Device and usage data</h3>
+<p>The extension creates a random device ID. We store its hash to enforce one active device per account. We count review starts, heartbeats, question numbers, AI operations and estimated costs. For Weekly hourly limits, we store a hash of an assignment digest and a timestamp. This lets us recognize a repeat without storing the activity URL or question text in the usage record.</p>
+<h3>Plan and payment data</h3>
+<p>The website currently uses Stripe test checkout. Use test information only. Stripe processes checkout and subscription management. Card and bank details go to Stripe and never reach BuzzPilot. We store your Stripe customer ID, the IDs of your payments and subscription, which plan you bought, its status, start, renewal and end dates, whether it is set to cancel, and the email on the purchase. We match a purchase to your BuzzPilot account by email, so buy with the same email you sign in with.</p>
 <h3>Basic technical info</h3>
-<p>We may log basic info like the extension version and error reports so we can fix bugs. Error reports don't include the page text.</p>
+<p>Our server logs error types and counts so we can fix bugs. They do not include page text, email addresses or sign-in codes. Our hosting provider also keeps its own infrastructure logs. The extension stores limited run status and history locally in your browser so its panel can show the state of a session.</p>
+<h3>This website</h3>
+<p>This website does not use analytics or advertising cookies. It loads fonts from Google Fonts, so Google receives your IP address and browser details when a page loads. The site is hosted on GitHub Pages, which keeps its own server logs.</p>
 
 <h2 id="not">What we don't collect</h2>
 <ul>
 <li>Your Buzz password (the extension uses your active browser session instead)</li>
 <li>Your school account password as provided directly to BuzzPilot (it is not requested or stored)</li>
-<li>Anything from other tabs or other websites</li>
+<li>Your card or bank details (Stripe handles these)</li>
+<li>Content from unrelated websites for AI review</li>
 <li>Your browsing history</li>
-<li>Page content from tabs or sites outside the supported Buzz activity</li>
+<li>Activity URLs in the assignment counter</li>
 </ul>
 
 <h2 id="use">How we use it</h2>
-<p>We use activity data to provide the requested walkthroughs and explanations, validate suggestions and operate and troubleshoot BuzzPilot. BuzzPilot is a study aid; generated suggestions may be entered into supported activity fields, and the extension may read activity status to determine whether an operation took effect. We do not use this information for advertising.</p>
+<p>We use activity content to provide the review you request and check whether actions took effect. We use account, device, usage and payment data for sign-in, plan access, fraud prevention, cost controls, refunds, support and troubleshooting. We do not use this information for advertising.</p>
+<p>BuzzPilot will use and share data obtained through Chrome APIs in accordance with the Chrome Web Store User Data Policy, including its <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Limited Use requirements</a>.</p>
 
 <h2 id="share">Who we share it with</h2>
 <p>We only share data with services we need to run BuzzPilot:</p>
 <ul>
-<li><b>BuzzPilot's configured decision service and AI provider</b> may receive the question prompts, answer choices and other limited activity text needed to generate or review suggestions. Their handling of that information is subject to their own terms and policies.</li>
-<li><b>Hosting and payment providers</b> may process the information needed to operate the service or a purchase. The specific providers and data flows will be identified in the checkout and service disclosures before paid hosted access is offered.</li>
+<li><b>Openference</b> routes the review content described above to AI providers for Gemini processing. We use zero data retention routing. Openference says it does not store prompts or responses. This setting covers model content. Usage metadata such as timing and token counts may still be retained.</li>
+<li><b>Stripe</b> processes payments, subscriptions, refunds and the customer portal.</li>
+<li><b>Fly.io</b> hosts our servers and our PostgreSQL database (United States, San Jose region).</li>
+<li><b>Resend</b> sends your sign-in code emails.</li>
+<li><b>Cloudflare</b> provides our domain name service, and <b>GitHub Pages</b> hosts this website.</li>
 </ul>
-<p>We don't sell your data, rent it out or share it for advertising. We'd only hand it over to someone else if the law makes us.</p>
+<p>We do not sell or rent your data or share it for advertising. We may disclose information when required by law.</p>
 
 <h2 id="keep">How long we keep it</h2>
-<p>The extension stores limited run status and history locally so its panel can show the state of a study session. You can clear available history in the panel. Activity text sent to a configured decision service is processed to provide the requested response; retention depends on the service and provider used.</p>
-<p>Before enabling hosted paid access, BuzzPilot will publish the applicable account, payment and retention details for the providers actually in use.</p>
+<ul>
+<li><b>Review content.</b> Our server processes questions, answers and images in memory without saving them in its database or application logs. Buzz keeps its own activity records.</li>
+<li><b>Account and usage.</b> We keep account, device, plan and usage records while the account exists. Access tokens expire after 15 minutes and refresh sessions last up to 30 days. Expired code hashes and inactive session records currently have no scheduled purge. Weekly hourly assignment hashes are eligible for cleanup after two hours.</li>
+<li><b>Payment records:</b> Stripe keeps its own payment records under its own policies, separately from ours.</li>
+<li><b>On your device.</b> The extension stores sign-in state, preferences, device ID, image acknowledgment, local review history and progress markers. Removing the extension clears its local storage.</li>
+</ul>
+<p>Account deletion removes your linked account records from our active database. A deletion audit record currently has no scheduled expiry. Deletion does not erase backups, hosting logs, payment records, email delivery records, AI gateway usage metadata or records held by Buzz. These are subject to separate retention practices.</p>
 
 <h2 id="security">Security</h2>
-<p>Connections to configured hosted services use HTTPS where available. The extension also uses the signed-in Buzz session in the browser to communicate with Buzz. No system is perfect. Review the service and provider disclosures before using BuzzPilot with sensitive course content.</p>
+<p>The extension connects to the BuzzPilot service over HTTPS. Our database stores hashes of sign-in codes, refresh tokens and device identifiers. No system can guarantee complete security.</p>
 
 <h2 id="kids">Age</h2>
 <p>BuzzPilot is for students 13 and older. If you're under 18, you need a parent or guardian's permission to use it and to buy a plan. We don't knowingly collect info from anyone under 13. If you think a kid under 13 is using BuzzPilot, email us and we'll delete their data.</p>
 
 <h2 id="choices">Your choices</h2>
 <ul>
-<li>Don't start a review on a page you don't want processed. BuzzPilot reads supported activity content when you start a review.</li>
-<li>Clear your history from the panel any time.</li>
+<li>Only start a review on material you have permission to share. Leave image questions off if images could expose sensitive details.</li>
+<li>Use Account to sign out or choose “Manage account deletion” to begin a deletion request.</li>
+<li>Cancel a Weekly Unlimited plan from the Account tab. Open "Manage or cancel" to reach Stripe's customer portal.</li>
 <li>Email <a href="mailto:buzzpilot.help@gmail.com">buzzpilot.help@gmail.com</a> to get a copy of your data or have it deleted.</li>
-<li>Uninstall the extension to stop everything.</li>
+<li>Uninstalling removes the extension from this browser. It does not cancel a subscription or delete your account.</li>
 </ul>
 <p>Depending on where you live, you may have extra rights under laws like the CCPA in California or the GDPR in Europe. Email us and we'll help.</p>
 
 <h2 id="changes">Changes</h2>
-<p>If we change this policy we'll update the date at the top. If it's a big change, we'll tell you in the extension before it takes effect.</p>
+<p>We update the date above when this policy changes. Check this page for the current version.</p>
 
 <h2 id="contact">Contact</h2>
 <p>Questions about privacy? Email <a href="mailto:buzzpilot.help@gmail.com">buzzpilot.help@gmail.com</a>.</p>
