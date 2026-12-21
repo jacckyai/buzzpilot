@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="BuzzPilot: Your Visual Study Copilot for Buzz">
 <meta property="og:description" content="Review AI suggestions and concept walkthroughs on supported Buzz question activities. You stay in control of your study session.">
-<meta property="og:image" content="https://jacckyai.github.io/buzzpilot/og-image.png">
+<meta property="og:image" content="https://buzzpilot.app/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -298,7 +298,7 @@ html{scroll-behavior:auto}
         </div>
       </div>
       <div class="bp s-idle" id="bp">
-        <div class="bph"><svg viewBox="0 0 24 24"><path d="M4.2 3.4 L18.6 11.2 L12.2 12.9 L9.6 19.6 Z" fill="#f4f4f5"/><path d="M4.2 3.4 L12.2 12.9 L9.6 19.6 Z" fill="#f4f4f5" opacity=".6"/><path d="M18.8,15.2L19.37,18.03L22.2,18.6L19.37,19.17L18.8,22L18.23,19.17L15.4,18.6L18.23,18.03Z" fill="#FFB224"/></svg>BuzzPilot<span class="tbs"><span class="tb on">Run</span><span class="tb">History</span><span class="tb">Context</span></span></div>
+        <div class="bph"><svg viewBox="0 0 24 24"><path d="M4.2 3.4 L18.6 11.2 L12.2 12.9 L9.6 19.6 Z" fill="#f4f4f5"/><path d="M4.2 3.4 L12.2 12.9 L9.6 19.6 Z" fill="#f4f4f5" opacity=".6"/><path d="M18.8,15.2L19.37,18.03L22.2,18.6L19.37,19.17L18.8,22L18.23,19.17L15.4,18.6L18.23,18.03Z" fill="#FFB224"/></svg>BuzzPilot<span class="tbs"><span class="tb on">Run</span><span class="tb">Account</span></span></div>
         <div class="stt" id="stt">Ready when you are.</div>
         <div class="prog"><i></i></div>
         <div class="sub2" id="sub2">Review a Buzz activity with you in control</div>
@@ -437,7 +437,7 @@ $('#plans').innerHTML=plans.map(p=>`<div class="plan spot rv${p.pro?' pro':''}">
 /* faq */
 const faqs=[
  ['Does it work on a school Chromebook?','If your school lets you install Chrome extensions, yes. Some schools lock that down, and if yours does it won\'t install.'],
-  ['What can BuzzPilot do on an activity?','BuzzPilot can fill supported quiz fields with AI suggestions. Check and edit them before submitting yourself. It can also start playback and advance lesson sections. Buzz may record completion or change grades as you go.'],
+  ['What can BuzzPilot do on an activity?','BuzzPilot can fill supported quiz fields with AI suggestions. Check and edit them before submitting yourself. On media lessons it skips to the end. On SCORM lessons it writes a completed status and a score of 100, even if the lesson contains an assessment you have not answered. On slide lessons it can advance sections. These actions can submit the activity or change your grade.'],
   ['What is the 24-Hour Crunch Pass?','$5 once for 24 hours from activation. Up to 25 activity starts, 300 questions and 120 AI operations. Restarting the same assignment can use another activity. A review can use more than one AI operation. Each limit applies separately. No renewal.'],
   ['What is Weekly Unlimited?','$12 per week, renewing until canceled. Up to 12 distinct assignments per rolling hour. Reopening one already counted uses no extra hourly slot. Each start counts toward 300 per week. Weekly limits also include 10,000 AI operations and a $25 estimated AI cost ceiling at no extra charge. Usage resets Thursday at 00:00 UTC. Cancel in Account and keep access through your paid week.'],
  ['Does BuzzPilot submit my work?','For supported quiz pages, the current study workflow pauses before the final quiz submission so you can review and decide what to do. Some page controls or answer events can have page-specific effects; inspect the activity and follow your school\'s rules.'],
